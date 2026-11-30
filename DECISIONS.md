@@ -103,4 +103,13 @@ There is also the phone number repeated so that guests changing pickup times cou
 
 I added two buttons one for home and another to review order items placed, this is to encourage interactivity with the user. 
 
+-------------
+
+
+
+                                Why I wouldn't have an additional loading screen
+The current loading screen jumping straight to confirmation worked fine, it was just the lack of information on the page. 
+
+                                                    Error message
+The customer needs to put their name for the order confirmation so it can move forward. 
 
