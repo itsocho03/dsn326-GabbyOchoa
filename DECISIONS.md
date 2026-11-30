@@ -67,4 +67,40 @@ In option C, during a rush guests are given a pickup time with a choice to updat
 
 
 
+-------------
+                                            FIRST SCREEN: USE OF STATES
+Needs default, focused,pressed,hover,loading,success button states 
+
+The rest don't apply because you wouldn’t encounter a disabled feature on this page.You also would not encounter a high risk error interactive element found under destructive state.  
+
+
+                                            SECOND SCREEN: USE OF STATES
+Needs default,hover,pressed,loading, button state
+
+Because this is the final page and is more of a summary than anything else, there is no success state needed as this is the success page. The other states I listed are needed because of the two buttons available on the page to review the cart and to go back to the home page.
+
+
+-------------
+                                            New text in the checkout cart: 
+I started with a two sentence summary telling the user to review their cart and then choose pickup time. 
+
+I chose to create a longer page where you first review your cart items, and then right after choosing a pickup time. 
+
+You then have the choice to change a pickup time, and are reminded of that time throughout the process. 
+
+There is also a section after order name, that is for special requests/important order related information.
+
+I also added the phone number of the restaurant for direct questions and interaction for guests who need the extra help.
+ 
+                                          New text in the confirmation screen: 
+I wanted to keep it simple, and straightforward. 
+
+ I added text to summarize the order number, name, and pickup time. 
+ 
+I also added instructions for pickup
+
+There is also the phone number repeated so that guests changing pickup times could call.
+
+I added two buttons one for home and another to review order items placed, this is to encourage interactivity with the user. 
+
 
