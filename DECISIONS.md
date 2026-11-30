@@ -113,3 +113,16 @@ The current loading screen jumping straight to confirmation worked fine, it was 
                                                     Error message
 The customer needs to put their name for the order confirmation so it can move forward. 
 
+
+--------
+| Screen | Default | Hover | Focus | Active | Disabled | Error | Empty | Loading | Why the others don’t apply |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | --- |
+| **Payment (before)** | ? | ? | ? | ? | ? | ? | ? | ? | Hint: does anything here change in your design, or only the time line? |
+| **Order placed (your change)** | ? | ? | ? | ? | ? | ? | ? | ? | Hint: can this screen ever be empty? Can it fail to load? |
+| **After (you pick)** | ? | ? | ? | ? | ? | ? | ? | ? | Depends on the screen you choose. |
+
+
+
+
+
+
