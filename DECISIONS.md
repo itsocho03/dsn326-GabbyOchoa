@@ -103,7 +103,7 @@ There is also the phone number repeated so that guests changing pickup times cou
 
 I added two buttons one for home and another to review order items placed, this is to encourage interactivity with the user. 
 
--------------
+------------- 
 
 
 
