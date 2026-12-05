@@ -117,9 +117,8 @@ The customer needs to put their name for the order confirmation so it can move f
 --------
 | Screen | Default | Hover | Focus | Active | Disabled | Error | Empty | Loading | Why the others don’t apply |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | --- |
-| **Payment (before)** | ? | ? | ? | ? | ? | ? | ? | ? | Hint: does anything here change in your design, or only the time line? |
-| **Order placed (your change)** | ? | ? | ? | ? | ? | ? | ? | ? | Hint: can this screen ever be empty? Can it fail to load? |
-| **After (you pick)** | ? | ? | ? | ? | ? | ? | ? | ? | Depends on the screen you choose. |
+| **Payment (before)** | yes | yes | Yes | yes | no | no | yes | Listed above | Hint: does anything here change in your design, or only the time line? |
+| **Order placed (your change)** | Yes | yes | Yes | Yes | No | No | No | Yes | Hint: can this screen ever be empty? Can it fail to load? |
 
 
 
