@@ -123,5 +123,12 @@ The customer needs to put their name for the order confirmation so it can move f
 
 
 
+                                                    Comparison report 
+                                                    1. Method
+Script used: identical to Week 2 / changed (explain)
+If you changed a task, the wording, or the order, say so here and say what it does to the comparison. A changed script doesn't fail the assignment. Hiding one does.
+Participants: two — the same two from Week 2 if you got them, otherwise two fresh recruits. Say which.
+<img width="610" height="118" alt="image" src="https://github.com/user-attachments/assets/fd0e2b22-957a-4880-abcc-dedb9578c58d" />
+
 
 
