@@ -131,4 +131,78 @@ Participants: two — the same two from Week 2 if you got them, otherwise two fr
 <img width="610" height="118" alt="image" src="https://github.com/user-attachments/assets/fd0e2b22-957a-4880-abcc-dedb9578c58d" />
 
 
+                                                      2. Raw results
+<img width="610" height="443" alt="image" src="https://github.com/user-attachments/assets/61327791-39de-4a13-b4b7-ef613b6887b8" />
+
+Both participants cut their time for the first task in more than half(Task 1)
+User 2 used the continue browsing button when removing an item from cart while user 1 clicked remove and added another of a different item(Task 2). 
+
+It took user one in the first experiment 5  minutes 10 seconds to complete and user two took 6 minutes. In the second experiment it took user one 1 minute and 24 seconds to complete and user two, 3 minutes and 30 seconds to finish 
+User 1 completes the task 3 minutes and 46 seconds less to complete faster than before
+User 2 completed the task 2 minutes and 30 seconds faster than before
+
+Task 1-5 user 1 difference: 
+Task 1: 1 minute and 46 seconds faster 
+Task 2: 5 seconds faster 
+Task 3: 22 seconds faster
+Task 5: 1 minute and 29 seconds faster  
+
+Task 1-5 user 2 difference: 
+Task 1: 1 minute and 36 seconds faster 
+Task 2: 4 seconds slower 
+Task 3: 11 seconds faster
+Task 5: 35 seconds faster
+
+                                                  3. The pre-registered measure
+The measure I named in Week 2:Participants can choose pickup times, and later confirm what final pickup time, and order summary is presented. This must be for both participants with no expectation. If participants feel the checkout process is incomplete and they are unsure of pickup times the measure is failed.
+
+The threshold I set:User 1 and 2 can complete their tasks faster than before. 
+
+What happened: Both users were able to find every part of tasks in the script and complete them faster than the first experiment. Users both felt order was completed and pickup time was working. 
+
+Did I hit it? yes / no / partly, and how
+Yes Users both completed tasks, and faster. 
+
+                                          4. Why this comparison is unfair to the original
+  
+1)I retested the same two people I had used for the first experiment. Luckily enough time had passed where they weren't doing things out of memory, but rather going through the script as normal. I noticed right away the difference of comfortability, and making things more simple (such as the ingredients being changeable when selecting menu items and having a spot for special requests in the end), I also noticed that less questions were asked than the first time. There is a 20 year age gap between the two users and although user 2's first language is Spanish, they were able to easily navigate through the website. For user 1, she was able to maneuver quicker because she kept her order small and simple. It took her 3 minutes and 46 seconds less to finish all 5 tasks. She noticeably took a lot less time reading when she was adding to her cart due to how I simplified it. She was no longer spending time reading and writing special requests but just clicking off ingredients she didn't want. It wasn't until later in the cart that she was to write down the special requests(to feel secure). Another note is that she was the only user of the two to ask me about calling the restaurant if she wanted more than an hour later for pickup and that she quickly was able to locate the phone number to answer her own question. The last thing I noticed for her was the difference in reaction in the confirmation page and how she knew her next steps when previously she was confused. Now, user 2 also had a lot faster time of completion with 2 minutes and 30 seconds less. In the first week 2 tests, he was very detail oriented and spent a lot of time reading and making sure things were removed that needed to be (for task 1-2). This time, he was able to quickly locate all the items and remove what he needed to. The only part that confused him was in task 2, where he decided to remove an item in the cart and went back to browse instead of adding another of what he already had. But, just as user 1, he felt completed and had no questions at the end of his order. 
+
+
+                              Synthetic data. What's fake in your build, and how does that make tasks easier? 
+The payment method and tip transactions are fake, but allow a real simulation of what the checkout process would look and feel like. 
+Scope. How many screens does your build cover, and what does the current version have to carry that yours doesn't?
+My build covers standard mobile and desktop in the checkout process screens including menu, cart, and confirmation, and errors. 
+
+            Missing business reality. What's absent from your build — upsells, legal copy, edge-case items, real menu volume?
+I would say calls to actions and deals are really missing from the website to make it feel more realistic. Right now, it's less of an interesting design and more of functionality. Liabilities and legal writing and warnings are also not seen in my rendition. 
+Tester expectations. Your participants knew it was student work. How forgiving did that make them?
+I think they came with little to no expectation and more just hoping that the process felt smoother than the original process(which it did). 
+
+                                                          Moderator effect. 
+I tried my best to not influence the way they did things with how I answered the questions. I tried to only answer in ways that they would have to look for a solution (such as when user 1 wanted to make a call to the restaurant). 
+                    
+                                                            Two of your own
+
+
+ 7.I don't believe that the session went smoother being I moderated the first, I honestly barely spoke and let issues arise where they did. I believe that the users both experienced an easier path with my redesign and if I had interrupted or step in more then I would believe my moderation played a bigger role. 
+ 
+8. I chose not to change the role card even though I believe that it could be reworded, because I wanted to make sure I was comparing the same tasks so that time is a solid piece of evidence of change. I think that I should have tried to make the role card more broad to leave for more interpretation or free range.
+
+   
+              The honest question: how much of your result do you think is the design, and how much is everything above?
+I think that my result is honest, I think that the overall script and tasks were straight forward and realistic. I think I nailed the real issue of the process of both users and was able to find a solution that was not over-bearing or complicated. I reached my conclusion and although improvement could have been made to the role card, I think that both my moderation of the tests and the test itself ran smoothly both times. 
+
+
+
+                                                      5. The framing sentence
+ Before this could ship, we'd need to run a standard A/B live testing with 50/50 participants measuring two different designed checkout process screens, and the result that would settle it is which percentage of the two groups could best complete the task given to both(in this case would be similar to role card)
+
+                                                     6. What I'd change now
+In hindsight, I now believe I would focus a bit more on design as I think my layout, sizing, and color choices can be a bit confusing (things tend to blend in together rather than stand out). I believe that the user was able to complete the task easier because of the role card. I believe if I tried to make it broader, and also had a more complicated task the user could run into more errors (such as pickup up after than the times listed under pickup). In my tests, I noticed the user having to scan and re-read things instead of automatically knowing where to go and what to press. Adding things like a call to action or a large pickup time drop down and ETA, would facilitate the process. 
+
+
+
+
+
+
 
