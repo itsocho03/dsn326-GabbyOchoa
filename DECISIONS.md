@@ -201,8 +201,28 @@ I think that my result is honest, I think that the overall script and tasks were
 In hindsight, I now believe I would focus a bit more on design as I think my layout, sizing, and color choices can be a bit confusing (things tend to blend in together rather than stand out). I believe that the user was able to complete the task easier because of the role card. I believe if I tried to make it broader, and also had a more complicated task the user could run into more errors (such as pickup up after than the times listed under pickup). In my tests, I noticed the user having to scan and re-read things instead of automatically knowing where to go and what to press. Adding things like a call to action or a large pickup time drop down and ETA, would facilitate the process. 
 
 
+--------
+                                                    Part 1 — Iterate on the sessions
 
+“What if I cannot be there within an hour and need more time?”. User 1 felt as though her inability to choose a later time in the day for pickup time was stressful. 
+“Why is the add and subtract item below the item?”. User 1 felt that during checkout, her cart was harder to read due to legibility issues of hierarchy. 
+“What do I do next”(User 1), “Where do I click?”(User 2). Both users had a bit of a harder time in checkout than in confirmation. This is because I think a lot of things on the page had similar looks, background, colors, so it easily could blend in. 
 
+                                                            Change something.
+ For each change: the finding, what you changed, and why that change addresses that finding. Before and after.
+To help the stress, I would make the time span for pickup a bit more varied. But to also aid in later times, I placed the phone number with instructions for the user to contact for any questions or concerns about pickup time/time changes. 
+I agree with her take, and although user 2 was not as vocal he spent more time re reading the cart to make sure his items were correct when asked to make a change to it in a task. To fix this, I would change the color of the item's name to provide separations for where each new item starts. 
+To help any illegibility issue when in checkout, I would change the font sizes and dramatize the important things more (pickup times, buttons, menu items in cart). Before a user may have to double check before clicking anything, but if they are Dramatized then it would fix that issue. 
+
+  
+                                                            Name what you're not fixing
+I changed the pickup times to be noticeable, with the mark color from rail to exemplify importance, also increasing the font sizing and placing  it on top of the pickup time button drop down. (This was not specified before and continued to follow the sizing and colors for primary fonts.
+Adding specification for the tip amounts and interactivity in the checkout process. Before, Figma created its own layout and tip options without ability to interact, only as text.
+Although the layout spec was given to Figma I had to specify to follow the Standard mobile and desktop densities, as well as some minor placements and alignments.
+The buttons were being created following the rail system, but not the specs I added for hover and background color. I changed this to make sure the color was red and then the hover and loading icon were all present during interaction. This color change also helps users visualize where to click. 
+
+                                                              Re-run the test 
+With the right specs, Figma understood how to create the layout, sizing, and appearance I wanted for the flow of the checkout and confirmation page. The font changes were another gap I didn't realize before that needed to be specified and called while re-running the test. 
 
 
 
